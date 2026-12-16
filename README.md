@@ -1,3 +1,19 @@
+# Dirac’s conjecture on vertex-critical graphs without critical edges
+
+## Original statement
+
+For every such $k$, does there exist a graph $G$ with $\chi(G)=k$ such that $\chi(G-v)<k$ for every vertex $v$, and $\chi(G-e)=k$ for every edge $e$ of $G$?
+
+## Source or original work
+
+Gabriel A. Dirac’s conjecture, reported by Paul Erdős in On some Aspects of my Work with Gabriel Dirac, 1989, printed page 113, opening paragraph.
+
+## Definitions and assumptions
+
+Let $k$ be an integer with $k \ge 4$. All graphs are finite and simple. Write $\chi(G)$ for the chromatic number of $G$. The graph $G-v$ deletes the vertex $v$ and all its incident edges. The graph $G-e$ keeps all vertices and deletes the edge $e$.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
